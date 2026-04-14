@@ -1,4 +1,4 @@
-# 🧩 Sudoku CSP Solver — AI Lab Module 2
+# 🧩 Sudoku CSP Solver
 
 An interactive Sudoku solver built with Python and Tkinter, demonstrating **Constraint Satisfaction Problem (CSP)** techniques. Compare **AC-3 Arc Consistency** against **Backtracking Search** with MRV heuristics — live, with a fully playable GUI.
 
